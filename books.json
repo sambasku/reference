@@ -1,0 +1,69 @@
+[
+  {
+    "id": "kamus-bahasa-melayu-sambas-indonesia",
+    "name": "KAMUS BAHASA MELAYU SAMBAS-INDONESIA",
+    "writer": [
+      "Agus Syahrani"
+    ],
+    "year": 1998,
+    "publisher": null,
+    "city": "Sambas",
+    "isbn": null,
+    "edition": null,
+    "pages": 182,
+    "language": "id",
+    "topics": [
+      "bahasa",
+      "fonologi",
+      "melayu-sambas"
+    ],
+    "license": "CC BY-NC 4.0",
+    "source_url": null,
+    "collection": {
+      "holder": null,
+      "holder_type": null,
+      "location": null,
+      "call_number": null,
+      "inventory_code": null,
+      "catalog_url": null,
+      "accessed_at": null
+    },
+    "pdf_status": "available",
+    "pdf_url": null,
+    "notes": "Fotocopy dari buku asli yang bersumber dari Perpustakaan Daerah Kabupaten Sambas"
+  },
+  {
+    "id": "kamus-dan-ensiklopedia-bahasa-melayu-sambas-indonesia",
+    "name": "KAMUS DAN ENSIKLOPEDIA BAHASA MELAYU SAMBAS-INDONESIA",
+    "writer": [
+      "Drs. Herzi Hamidi",
+      "H. Hamidi AR"
+    ],
+    "year": null,
+    "publisher": null,
+    "city": "Sambas",
+    "isbn": null,
+    "edition": 1,
+    "pages": 218,
+    "language": "id",
+    "topics": [
+      "bahasa",
+      "ensiklopedia",
+      "melayu-sambas"
+    ],
+    "license": "CC BY-NC 4.0",
+    "source_url": null,
+    "collection": {
+      "holder": null,
+      "holder_type": null,
+      "location": null,
+      "call_number": null,
+      "inventory_code": null,
+      "catalog_url": null,
+      "accessed_at": null
+    },
+    "pdf_status": "available",
+    "pdf_url": null,
+    "notes": "Dokumen skan PDF hasil pinjaman dari Suhendri"
+  }
+]
